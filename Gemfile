@@ -11,6 +11,6 @@ group :development, :test do
   gem "asciidoctor", "~> 2.0"
   gem "minitest", "~> 6.0"
   gem "rake", "~> 13.0"
-  gem "rexml", "~> 3.0"
+  gem "rexml", "~> 3.4"
   gem "rubocop", "~> 1.92", require: false
 end
